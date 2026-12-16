@@ -1,4 +1,4 @@
-# Lynx Samurai — site mockup
+# Lynx Samurai and Gaming — site mockup
 
 Static site, same pattern as `sawyers-squishys` (GitHub Pages + Cloudflare-registered domain + Web3Forms contact + `events.json`).
 
